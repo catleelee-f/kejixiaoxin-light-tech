@@ -1,6 +1,6 @@
-# Kejixiaoxin Light Tech 1.0.0
+# Kejixiaoxin Light Tech 1.0.2
 
-Initial open-source release of the Kejixiaoxin Light Tech WordPress theme.
+Mobile layout refinement release of the Kejixiaoxin Light Tech WordPress theme.
 
 ## Highlights
 
@@ -10,6 +10,7 @@ Initial open-source release of the Kejixiaoxin Light Tech WordPress theme.
 - Responsive homepage, archive, single post, and page templates.
 - Built-in GitHub screenshots and static preview pages.
 - WordPress theme preview image via `screenshot.png`.
+- Improved `Homepage - Mobile` screenshot and narrow-screen layout.
 
 ## Install
 
